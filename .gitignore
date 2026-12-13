@@ -1,0 +1,35 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets & local configuration
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Runtime data & screenshots (含验证码截图，勿提交)
+course_picker/data/
+uuid_screenshot.png
+login_error.png
+*.log
+
+# 个人历史脚本（含早期硬编码账号信息，不参与分发）
+legacy/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
